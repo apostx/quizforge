@@ -1,0 +1,8 @@
+node_modules
+
+# Generated TSV output
+*.tsv
+
+# Your private question data — do NOT commit copyrighted exam content.
+# Keep real source files here locally; only the synthetic samples/ are tracked.
+/questions/

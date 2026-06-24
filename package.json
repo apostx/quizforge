@@ -1,0 +1,17 @@
+{
+  "name": "quizforge",
+  "version": "0.1.0",
+  "description": "Convert quiz/exam question exports (JSON/HTML) into a normalized TSV you can paste straight into Google Sheets.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "convert": "tsx src/convert.ts",
+    "convert:samples": "tsx src/convert.ts samples",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.9.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "https://viewer.measureup.com/test/launch": [
+    {
+      "props": {
+        "componentData": {
+          "test": {
+            "questionsContent": [
+              {
+                "id": "q-0001",
+                "content": {
+                  "concreteType": "single-choice",
+                  "stem": "Which AWS compute service runs code without provisioning or managing servers?",
+                  "exhibits": [],
+                  "choices": [
+                    { "id": "c-a", "text": "Amazon EC2", "explanation": "EC2 requires you to provision and manage instances." },
+                    { "id": "c-b", "text": "AWS Lambda", "explanation": "Lambda runs your code serverlessly in response to events." },
+                    { "id": "c-c", "text": "Amazon ECS on EC2", "explanation": "This still relies on EC2 instances you manage." }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "/https:\\/\\/launcher\\.measureup\\.com\\/v1\\/questions\\/.*\\/answer/i": [
+    {
+      "answer": {
+        "questionName": "q-0001",
+        "explanation": "AWS Lambda is a serverless compute service: you upload code and AWS runs it without any servers to manage.",
+        "selectedChoiceIds": ["c-b"]
+      }
+    }
+  ]
+}

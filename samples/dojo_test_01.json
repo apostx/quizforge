@@ -1,0 +1,8 @@
+{
+  "1001": {
+    "e": {
+      "c": [0, 1, 0, 0],
+      "AnswerMessage": "Amazon DynamoDB is a fully managed, serverless NoSQL database that delivers single-digit millisecond performance at any scale."
+    }
+  }
+}

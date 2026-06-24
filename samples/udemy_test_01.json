@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "assessment_type": "single",
+      "correct_response": ["b"],
+      "prompt": {
+        "question": "<p>Which AWS service provides a logically isolated virtual network for your resources?</p>",
+        "explanation": "Amazon VPC lets you provision a logically isolated section of the AWS Cloud where you control IP ranges, subnets, and routing.",
+        "answers": [
+          "Amazon Route 53",
+          "Amazon VPC",
+          "AWS Identity and Access Management (IAM)",
+          "Amazon CloudFront"
+        ]
+      }
+    }
+  ]
+}

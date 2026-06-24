@@ -1,0 +1,20 @@
+{
+  "data": {
+    "questions": {
+      "unAttempted": [
+        {
+          "question": {
+            "content": "<p>Which AWS service should you use to decouple components of an application with a managed message queue?</p>",
+            "solution": "Amazon SQS is a fully managed message queuing service used to decouple and scale microservices, distributed systems, and serverless applications.",
+            "user_answers": [
+              { "content": "Amazon SNS", "rationale": "SNS is pub/sub messaging, not a point-to-point queue.", "correct": false },
+              { "content": "Amazon SQS", "rationale": "SQS is a fully managed message queue for decoupling components.", "correct": true },
+              { "content": "Amazon Kinesis Data Streams", "rationale": "Kinesis is for real-time streaming, not simple queuing.", "correct": false },
+              { "content": "AWS Step Functions", "rationale": "Step Functions orchestrates workflows, it is not a queue.", "correct": false }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

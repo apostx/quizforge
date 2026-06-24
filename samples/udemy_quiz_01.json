@@ -1,0 +1,18 @@
+{
+  "data": {
+    "quizItemSearch": {
+      "items": [
+        {
+          "text": "<p>Which AWS service lets you run containers without provisioning or managing servers?</p>",
+          "explanation": "AWS Fargate is a serverless compute engine for containers that works with both Amazon ECS and Amazon EKS.",
+          "correctOption": { "id": "opt-2" },
+          "options": [
+            { "id": "opt-1", "text": "Amazon EC2", "explanation": "EC2 requires you to provision and manage the underlying instances." },
+            { "id": "opt-2", "text": "AWS Fargate", "explanation": "Fargate runs containers serverlessly — no servers to manage." },
+            { "id": "opt-3", "text": "Amazon Lightsail", "explanation": "Lightsail targets simple VPS workloads, not serverless containers." }
+          ]
+        }
+      ]
+    }
+  }
+}

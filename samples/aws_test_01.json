@@ -1,0 +1,27 @@
+[
+  {
+    "question_content": "<p>A company needs durable object storage that scales automatically. Which service should they use?</p>",
+    "answer_choices": [
+      {
+        "choice_content": "Amazon EBS",
+        "solution_content": "EBS is block storage attached to a single EC2 instance, not object storage.",
+        "correct": false
+      },
+      {
+        "choice_content": "Amazon S3",
+        "solution_content": "S3 is durable, virtually unlimited object storage — the correct choice.",
+        "correct": true
+      },
+      {
+        "choice_content": "Amazon EFS",
+        "solution_content": "EFS is a shared file system, not object storage.",
+        "correct": false
+      },
+      {
+        "choice_content": "AWS Backup",
+        "solution_content": "AWS Backup orchestrates backups; it is not primary object storage.",
+        "correct": false
+      }
+    ]
+  }
+]
